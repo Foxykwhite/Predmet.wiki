@@ -25,27 +25,6 @@ classDiagram
         +Product product
         +int quantity
     }
-
-    class UserViewSet {
-        +list queryset
-        +UserSerializer serializer_class
-    }
-
-    class ProductViewSet {
-        +list queryset
-        +ProductSerializer serializer_class
-    }
-
-    class OrderViewSet {
-        +list queryset
-        +OrderSerializer serializer_class
-    }
-
-    class OrderItemViewSet {
-        +list queryset
-        +OrderItemSerializer serializer_class
-    }
-
     class api_home {
         +GET Возвращает список всех маршрутов API
     }
@@ -62,11 +41,6 @@ classDiagram
     Order "1" --> "many" OrderItem : содержит
     OrderItem "1" --> "1" Product : относится к
     OrderItem "many" --> "1" Order : принадлежит
-
-    UserViewSet --> User : управляет
-    ProductViewSet --> Product : управляет
-    OrderViewSet --> Order : управляет
-    OrderItemViewSet --> OrderItem : управляет
 
     api_home --> collect_routes : вызывает
     collect_routes --> get_base_url : использует
