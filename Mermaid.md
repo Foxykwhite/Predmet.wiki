@@ -1,7 +1,6 @@
-![Gravizo Diagram](https://g.gravizo.com/svg?
-  digraph G {
-    User -> Order;
-    Order -> OrderItem;
-    OrderItem -> Product;
-  }
-)
+```mermaid
+graph TD;
+    User -->|создает| Order;
+    Order -->|содержит| OrderItem;
+    OrderItem -->|ссылается на| Product;
+```
